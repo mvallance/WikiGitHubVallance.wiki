@@ -2,8 +2,6 @@
 I am a researcher in **Virtual Reality (VR)** technologies, training, education and pragmatic implementations. As an academic researcher and Principal Investigator I have worked with program managers, UI designers, software development engineers, business leaders and administrators, effectively communicating content, processes, outcomes, data analysis, recommendations and promotions. I am well versed in communication technologies and have advanced skills, particularly in the use of emerging metaverse applications and implementations. I am currently diversifying my expertise and experience into structured **Technical Writing**. 
 More about me: [https://michaelvallance7509044.post.pro/](https://michaelvallance7509044.post.pro/)
 
-
-
 ## Experience: Virtual Reality
 * Researcher analyzing the impact on communication of virtual reality and extended reality in multiple disciplines. 
 * Research funding from Japan’s JAIST and UK’s PMI2. 
