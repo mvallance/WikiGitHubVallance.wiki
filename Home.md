@@ -17,5 +17,6 @@ More about me: [https://michaelvallance7509044.post.pro/](https://michaelvallanc
 --- | --- | --- 
 | col1 text | col2 text | col3 text |
 
+Email [mvallance@mac.com](mailto:mvallance@mac.com)
 
 
