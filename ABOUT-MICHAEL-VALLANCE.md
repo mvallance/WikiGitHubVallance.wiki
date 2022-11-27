@@ -3,6 +3,9 @@ I am a researcher in **Virtual Reality (VR)** technologies, training, education 
 More about me: [https://michaelvallance7509044.post.pro/](https://michaelvallance7509044.post.pro/)
 
 
+![image_webpage](https://github.com/mvallance/WikiGitHubVallance/blob/56746eafdca84ccfb90ee37e6f3475b03c002460/resume_image1.jpg)
+
+
 ## Experience: Virtual Reality
 * Researcher analyzing the impact on communication of virtual reality and extended reality in multiple disciplines. 
 * Research funding from Japan’s JAIST and UK’s PMI2. 
