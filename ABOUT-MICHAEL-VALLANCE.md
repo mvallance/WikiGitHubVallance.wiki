@@ -17,9 +17,9 @@ More about me: [https://michaelvallance7509044.post.pro/](https://michaelvallanc
 * Over 50 hardware and software reviews, and instruction articles published in The Straits Times, Singapore and The New Straits Times, Malaysia (the national newspapers of the respective countries), Digital Home and CHIP computer and communications magazine.
 
 
-| col1 | col 2 | col3 |
+| RESUME | col 2 | col3 |
 --- | --- | --- 
-| col1 text | col2 text | col3 text |
+|  | col2 text | col3 text |
 
 Email [mvallance@mac.com](mailto:mvallance@mac.com)
 
