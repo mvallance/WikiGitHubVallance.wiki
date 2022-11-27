@@ -17,9 +17,9 @@ More about me: [https://michaelvallance7509044.post.pro/](https://michaelvallanc
 * Over 50 hardware and software reviews, and instruction articles published in The Straits Times, Singapore and The New Straits Times, Malaysia (the national newspapers of the respective countries), Digital Home and CHIP computer and communications magazine.
 
 
-| .) | RESUME - short(docx) | . |
+|  | RESUME - short(docx) |  |
 --- | --- | --- 
-| * | [Resume](https://github.com/mvallance/WikiGitHubVallance/blob/56746eafdca84ccfb90ee37e6f3475b03c002460/Vallance_resume_2022.docx) | * |
+| * | [Resume link](https://github.com/mvallance/WikiGitHubVallance/blob/56746eafdca84ccfb90ee37e6f3475b03c002460/Vallance_resume_2022.docx) | * |
 
 Email [mvallance@mac.com](mailto:mvallance@mac.com)
 
